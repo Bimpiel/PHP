@@ -1,0 +1,10 @@
+/* Events Calendar */
+@media (max-width: 479px) {
+  :root {
+    --theme-var-event-padding-coef: 1;
+    --theme-var-event-margin-coef: 2;
+    --theme-var-event-meta-width: 100%;
+  }
+}
+
+
